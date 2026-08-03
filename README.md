@@ -4,10 +4,10 @@ Discover the joy of organizing your tasks with my intuitive app! Effortlessly cr
 
 
 
-#
+# How the App Works
 <img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/todo%20lista.png">
 
-#
+
 <img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/todo%20kreator.png">
 
 

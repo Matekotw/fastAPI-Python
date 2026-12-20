@@ -5,31 +5,31 @@ Discover the joy of organizing your tasks with my intuitive app! Effortlessly cr
 
 How the App Works
 # 
-<img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/todo%20lista.png">
+<img align="left" width="700" height="400" src="docs/screenshots/todo-lista.png">
 
 
-<img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/todo%20kreator.png">
-
-
-
-<img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/funkcja%20edytowania.png">
+<img align="left" width="700" height="400" src="docs/screenshots/todo-kreator.png">
 
 
 
-<img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/formularz%20.png">
-
-
-<img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/panel%20logowania.png"> 
+<img align="left" width="700" height="400" src="docs/screenshots/funkcja-edytowania.png">
 
 
 
-<img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/swager%20doc.png">
+<img align="left" width="700" height="400" src="docs/screenshots/formularz.png">
+
+
+<img align="left" width="700" height="400" src="docs/screenshots/panel-logowania.png"> 
 
 
 
-<img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/swager%20doc2.png">
+<img align="left" width="700" height="400" src="docs/screenshots/swager-doc.png">
 
 
 
-<img align="left" width="700" height="400" src="https://github.com/Matekotw/scr/blob/main/swager%20doc3.png">
+<img align="left" width="700" height="400" src="docs/screenshots/swager-doc2.png">
+
+
+
+<img align="left" width="700" height="400" src="docs/screenshots/swager-doc3.png">
 
